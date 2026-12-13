@@ -70,6 +70,7 @@ def creer_facture(df, client, numero):
     c.save()
     return buffer.getvalue()
 
+st.set_page_config(page_title="Générateur de factures PDF")
 st.title("Générateur de factures")
 st.write("Bienvenue !")
 
